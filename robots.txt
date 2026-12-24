@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://ilsan.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:f7691ac5dcef3bf10cf972b32be615af1db6ed3a5c732c74ae304b8633baef09:h3eFpSw+Zii7FXTJQZjnsQ==
